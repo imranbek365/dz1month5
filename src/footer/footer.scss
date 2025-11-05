@@ -1,0 +1,66 @@
+.footer {
+  width: 100%;
+  max-width: 1200px;
+  margin: 100px auto 40px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-family: "Inter", sans-serif;
+  color: #000;
+
+  &__nav {
+    display: flex;
+    gap: 40px;
+    justify-content: flex-start;
+
+    a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #000;
+      transition: opacity 0.2s ease;
+
+      &:hover {
+        opacity: 0.6;
+      }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  &__left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    p {
+        padding-top: 30px;
+      font-size: 14px;
+      color: #485C11; 
+      letter-spacing: 1px;
+
+      span {
+        margin-left: 6px;
+        color: 485C11;
+      }
+    }
+  }
+
+  &__logo {
+    width: 22px;
+    height: auto;
+  }
+
+  &__rights {
+    font-size: 13px;
+    color: #485C11;
+    letter-spacing: 0.5px;
+  }
+}

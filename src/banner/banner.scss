@@ -1,0 +1,23 @@
+.banner {
+    width: 100%;
+    position: relative;
+
+    h1 {
+        font-size: 120px;
+        text-align: center;
+    }
+
+    &::before{
+        content: "";
+        position: absolute;
+        background-color: #8E9C78;
+        height: 362px;
+        width: 100%;
+        bottom: 0;
+        z-index: -1;
+        border-radius: 20px;
+    }
+    img {
+        padding-left: 120px;
+    }
+}
